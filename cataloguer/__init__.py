@@ -38,31 +38,40 @@ REPO_EXCLUDES = (
     "Expensify/App",  # Not an add-on
     "ftsef/queue-pop-notification",  # Not an add-on
     "gorilla-devs/",  # Minecraft stuff
+    "gregdeichler/ReforgedPatchDownloader",  # Not an add-on
     "HappyRot/AddOns",  # Compilation
     "hippuli/",  # Fork galore
     "itzg/mc-image-helper",  # Not an add-on
+    "Jdante313/wow-addon-butler-mac",  # Not an add-on
     "JsMacros/",  # Minecraft stuff
     "juraj-hrivnak/Underdog",  # Minecraft stuff
     "kamoo1/Kamoo-s-TSM-App",  # Not an add-on
     "Kirri777/WorldQuestsList",  # Fork
+    "kwhitewew-star/mc-server-installer",  # Not an add-on
     "layday/wow-addon-template",  # Template
     "link-fgfgui/mod-downloader",  # Not an add-on
     "livepeer/",  # Minecraft stuff
     "lowlee/MikScrollingBattleText",  # Fork
     "lowlee/MSBTOptions",  # Fork
+    "matt82198/Tuono",  # Egregious in its AI sloppiness
     "McTalian-WoW-Addons/wow-build-tools",  # Not an add-on
     "Mctalian/wow-build-tools",  # Not an add-on
     "medi8tor/Addons",  # Add-on pack
     "MikeD89/KarazhanChess",  # Hijacking BigWigs' TOC IDs, probably by accident
     "MinecraftLabs/beyond-adventures-modpack",  # Not an add-on
+    "NotNinomo/ChatScribe",  # Not an add-on
     "ogri-la/elvui",  # Mirror
     "ogri-la/tukui",  # Mirror
     "Oppzippy/HuokanGoldLogger",  # Archived
+    "Pentagongriculvert/wow-forever-addon-checker-2026",  # Not an add-on
+    "Piekario/wow-mcp",  # Add-on not available to download
     "pinged-eu/wow-addon-helloworld",  # Dummy add-on
     "rePublic-Studios/rPLauncher",  # Minecraft stuff
     "Rmkrs/WowSync",  # Not an add-on
+    "Shatterapcock38/Addon-Manager-World-Of-Warcraft",  # Untrustworthy
     "smashedr/MethodAltManager",  # Fork
     "szjunklol/Accountant",  # Fork
+    "szx-jn/DimensionWorks",  # Not an add-on
     "unix/curseforge-release",  # Template
     "unrealshape/AddOns",  # Add-on compilation
     "vicitafirea/InterfaceColors-Addon",  # Custom client add-on
@@ -71,6 +80,8 @@ REPO_EXCLUDES = (
     "vicitafirea/WarcraftUI-UpperBar-AddOn",  # Custom client add-on
     "VM-Chinese-translate-group/FTB-Skies-2-Chinese",  # Not an add-on
     "wagyourtail/JsMacros",  # More Minecraft stuff
+    "watdafawx/hopper",  # Not an add-on
+    "Wewoc/WoW-StatTracker",  # Not an add-on
     "WOWRainbowUI/RainbowUI-Era",  # Massive add-on bundle (from torkus)
     "WOWRainbowUI/RainbowUI-Retail",  # Massive add-on bundle (from torkus)
     "WowUp/WowUp",  # Not an add-on
